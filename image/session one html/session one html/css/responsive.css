@@ -1,0 +1,97 @@
+/* 1059px */
+/* Small Devices */
+/*  true*/
+@media (min-width: 576px) {
+  .w-sm-25 {
+    width: 25% !important;
+  }
+
+  .w-sm-33 {
+    width: 33.333333% !important;
+  }
+  .w-sm-50 {
+    width: 50% !important;
+  }
+
+  .w-sm-100 {
+    width: 100% !important;
+  }
+}
+
+/* Medium Devices */
+/* true */
+@media (min-width: 768px) {
+  .w-md-25 {
+    width: 25% !important;
+  }
+
+  .w-md-33 {
+    width: 33.333333% !important;
+  }
+
+  .w-md-50 {
+    width: 50% !important;
+  }
+
+  .w-md-100 {
+    width: 100% !important;
+  }
+}
+
+/* Large Devices */
+/* true */
+@media (min-width: 992px) {
+  .w-lg-25 {
+    width: 25% !important;
+  }
+
+  .w-lg-33 {
+    width: 33.333333% !important;
+  }
+
+  .w-lg-50 {
+    width: 50% !important;
+  }
+
+  .w-lg-100 {
+    width: 100% !important;
+  }
+}
+
+/* Extra Large Devices */
+@media (min-width: 1200px) {
+  .w-xl-25 {
+    width: 25% !important;
+  }
+
+  .w-xl-33 {
+    width: 33.333333% !important;
+  }
+
+  .w-xl-50 {
+    width: 50% !important;
+  }
+
+  .w-xl-100 {
+    width: 100% !important;
+  }
+}
+
+/* Extra Extra Large Devices */
+@media (min-width: 1400px) {
+  .w-xxl-25 {
+    width: 25% !important;
+  }
+
+  .w-xxl-33 {
+    width: 33.333333% !important;
+  }
+
+  .w-xxl-50 {
+    width: 50% !important;
+  }
+
+  .w-xxl-100 {
+    width: 100% !important;
+  }
+}
